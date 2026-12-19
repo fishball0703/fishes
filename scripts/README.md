@@ -7,7 +7,7 @@ Repo tooling.
     multi-platform release is CI (`.github/workflows/build.yml`) on a
     `v*` tag push; see the script's header before using it.
   - `publish-shell.sh` — syncs the open-core SHELL subset of this private
-    repo to the public repo (default `Lambenthan/fishes`), replacing manual
+    repo to the public repo (default `fishball0703/fishes`), replacing manual
     "remember to delete these folders" discipline with an allowlist +
     verification pass (proprietary-name scan, structural checks that
     `runtime/agents`/`runtime/plugins` carry only their placeholder,

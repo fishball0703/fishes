@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Publish the open-core SHELL subset of this private repo to the public
-# repo (Lambenthan/fishes) — replacing the manual "remember to delete these
+# repo (fishball0703/fishes) — replacing the manual "remember to delete these
 # folders before pushing" process with an allowlist + verification script.
 #
 # Safety model: default-DENY. Only paths in ALLOW below are ever copied out
@@ -23,7 +23,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 cd "$ROOT"
 
-PUBLIC_REPO="${PUBLIC_REPO:-Lambenthan/fishes}"
+PUBLIC_REPO="${PUBLIC_REPO:-fishball0703/fishes}"
 PUSH=0
 [ "${1:-}" = "--push" ] && PUSH=1
 

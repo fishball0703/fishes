@@ -14,7 +14,7 @@
 #   ossutil config   # paste your RAM sub-account AccessKey ID/Secret + endpoint
 #
 # Usage:
-#   OWNER=Lambenthan REPO=fishes TAG=v0.1.4 BUCKET=fishes-updates \
+#   OWNER=fishball0703 REPO=fishes TAG=v0.1.4 BUCKET=fishes-updates \
 #     scripts/release/sync-oss.sh
 #
 # Optional:

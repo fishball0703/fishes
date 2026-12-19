@@ -5,7 +5,7 @@
 import { isTauri, openExternal } from "@/lib/tauri";
 import { useRuntimeStore } from "@/lib/runtime";
 
-const REPO = "https://github.com/Lambenthan/fishes";
+const REPO = "https://github.com/fishball0703/fishes";
 
 export async function openFeedback(): Promise<void> {
   let version = "unknown";

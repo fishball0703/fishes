@@ -28,21 +28,21 @@ saved as files in your workspace, and the app documents how your data is handled
 
 ## Download
 
-The **[Releases](https://github.com/Lambenthan/fishes/releases/latest) page has ready-to-run packaged builds** — no environment setup, no compiling from source. Pick the file for your OS and run it.
+The **[Releases](https://github.com/fishball0703/fishes/releases/latest) page has ready-to-run packaged builds** — no environment setup, no compiling from source. Pick the file for your OS and run it.
 
 **Windows** — download an installer and run it:
 
 | Installer | When to use |
 |---|---|
-| **[`Fishes_0.3.0_x64-setup.exe`](https://github.com/Lambenthan/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64-setup.exe)** ✅ **recommended** | Most users. One-click install, smaller, auto-updates. |
-| [`Fishes_0.3.0_x64_en-US.msi`](https://github.com/Lambenthan/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64_en-US.msi) | Alternative — MSI-based / managed deployment. |
+| **[`Fishes_0.3.0_x64-setup.exe`](https://github.com/fishball0703/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64-setup.exe)** ✅ **recommended** | Most users. One-click install, smaller, auto-updates. |
+| [`Fishes_0.3.0_x64_en-US.msi`](https://github.com/fishball0703/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64_en-US.msi) | Alternative — MSI-based / managed deployment. |
 
 Most people should just download the **`.exe`**. All builds live on the
-[**Releases**](https://github.com/Lambenthan/fishes/releases/latest) page.
+[**Releases**](https://github.com/fishball0703/fishes/releases/latest) page.
 
 **macOS (Apple Silicon)** — download the DMG, open it, and drag Fishes to Applications:
 
-[`Fishes_0.3.0_aarch64.dmg`](https://github.com/Lambenthan/fishes/releases/download/v0.3.0/Fishes_0.3.0_aarch64.dmg)
+[`Fishes_0.3.0_aarch64.dmg`](https://github.com/fishball0703/fishes/releases/download/v0.3.0/Fishes_0.3.0_aarch64.dmg)
 
 The macOS build is not notarized by Apple yet, so the **first** launch is blocked by Gatekeeper (it is safe — there is just no paid Apple signature). Allow it once:
 
@@ -50,7 +50,7 @@ The macOS build is not notarized by Apple yet, so the **first** launch is blocke
 2. Open **System Settings → Privacy & Security**, scroll to **Security**, and next to "Fishes was blocked…" click **Open Anyway**.
 3. Enter your login password and click **Open**. From then on it opens normally with a double-click.
 
-_(Alternative — one command in Terminal: `xattr -cr /Applications/Fishes.app`, then double-click. Right-clicking "Open" no longer bypasses this on recent macOS. Intel Macs: use [`Fishes_0.3.0_x64.dmg`](https://github.com/Lambenthan/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64.dmg); the same allow-once steps apply.)_
+_(Alternative — one command in Terminal: `xattr -cr /Applications/Fishes.app`, then double-click. Right-clicking "Open" no longer bypasses this on recent macOS. Intel Macs: use [`Fishes_0.3.0_x64.dmg`](https://github.com/fishball0703/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64.dmg); the same allow-once steps apply.)_
 
 **Linux** — `.deb` and `.rpm` packages are on the Releases page.
 
@@ -160,7 +160,7 @@ stay pluggable.
 > the [Rust toolchain](https://rustup.rs) (for Tauri). macOS or Windows.
 
 ```bash
-git clone https://github.com/Lambenthan/fishes
+git clone https://github.com/fishball0703/fishes
 cd fishes
 pnpm install
 

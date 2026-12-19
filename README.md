@@ -25,21 +25,21 @@ Word。结果都保存为工作区里的文件,应用也写明了你的数据是
 
 ## 下载安装
 
-**[Releases](https://github.com/Lambenthan/fishes/releases/latest) 页面里就是封装好的成品安装包**——不用配环境、不用编译源码,选对应系统的文件,双击就能用。
+**[Releases](https://github.com/fishball0703/fishes/releases/latest) 页面里就是封装好的成品安装包**——不用配环境、不用编译源码,选对应系统的文件,双击就能用。
 
 **Windows** —— 下载安装包,双击运行:
 
 | 安装包 | 什么时候选 |
 |---|---|
-| **[`Fishes_0.3.0_x64-setup.exe`](https://github.com/Lambenthan/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64-setup.exe)** ✅ **推荐** | 绝大多数用户。双击安装,体积小,自带自动更新。 |
-| [`Fishes_0.3.0_x64_en-US.msi`](https://github.com/Lambenthan/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64_en-US.msi) | 备选 —— 需要 MSI 做企业/批量部署时用。 |
+| **[`Fishes_0.3.0_x64-setup.exe`](https://github.com/fishball0703/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64-setup.exe)** ✅ **推荐** | 绝大多数用户。双击安装,体积小,自带自动更新。 |
+| [`Fishes_0.3.0_x64_en-US.msi`](https://github.com/fishball0703/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64_en-US.msi) | 备选 —— 需要 MSI 做企业/批量部署时用。 |
 
 大多数人直接下 **`.exe`** 即可。所有版本都在
-[**Releases**](https://github.com/Lambenthan/fishes/releases/latest) 页面。
+[**Releases**](https://github.com/fishball0703/fishes/releases/latest) 页面。
 
 **macOS(Apple Silicon)** —— 下载 DMG,打开后把 Fishes 拖进「应用程序」:
 
-[`Fishes_0.3.0_aarch64.dmg`](https://github.com/Lambenthan/fishes/releases/download/v0.3.0/Fishes_0.3.0_aarch64.dmg)
+[`Fishes_0.3.0_aarch64.dmg`](https://github.com/fishball0703/fishes/releases/download/v0.3.0/Fishes_0.3.0_aarch64.dmg)
 
 Mac 版尚未做苹果公证,**首次**打开会被系统拦一下(提示"无法验证是否含恶意软件"——不是包有问题,是没买苹果签名)。放行一次即可,以后正常双击:
 
@@ -47,7 +47,7 @@ Mac 版尚未做苹果公证,**首次**打开会被系统拦一下(提示"无法
 2. 打开「系统设置 → 隐私与安全性」,往下滚到「安全性」区,在"已阻止 Fishes 以保护你的 Mac"旁边点「仍要打开」。
 3. 输入开机密码,再点「打开」。之后就当普通应用双击即可,不用再放行。
 
-_(备选 —— 终端跑一条:`xattr -cr /Applications/Fishes.app`,然后双击打开。较新版 macOS 上"右键→打开"已不能绕过,请用上面的设置法。Intel Mac 选 [`Fishes_0.3.0_x64.dmg`](https://github.com/Lambenthan/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64.dmg),放行步骤相同。)_
+_(备选 —— 终端跑一条:`xattr -cr /Applications/Fishes.app`,然后双击打开。较新版 macOS 上"右键→打开"已不能绕过,请用上面的设置法。Intel Mac 选 [`Fishes_0.3.0_x64.dmg`](https://github.com/fishball0703/fishes/releases/download/v0.3.0/Fishes_0.3.0_x64.dmg),放行步骤相同。)_
 
 **Linux** —— Releases 页提供 `.deb` 与 `.rpm`。
 
@@ -128,7 +128,7 @@ sidecar。界面不直接与模型对话,而是走一层薄 SDK,因此 skill、M
 > [Rust 工具链](https://rustup.rs)(Tauri 需要)。macOS 或 Windows。
 
 ```bash
-git clone https://github.com/Lambenthan/fishes
+git clone https://github.com/fishball0703/fishes
 cd fishes
 pnpm install
 
